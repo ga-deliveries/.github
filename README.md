@@ -11,6 +11,6 @@ The content that renders on the org profile lives in **`profile/README.md`**. Ed
 
 ## Contents
 - `profile/README.md` — the public landing page
-- `assets/` — images used by the page
+- `profile/images/` — banner, divider, footer, and button images used by the page
 
 The member-only landing page (what signed-in org members see) is maintained separately in the `.github-private` repository.
