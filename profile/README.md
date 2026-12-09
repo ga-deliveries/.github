@@ -4,7 +4,7 @@
 
 ## Welcome
 
-This organization hosts General Assembly's **per-cohort delivery repositories**, one private repository per enterprise program cohort.
+This organization hosts General Assembly's **per-cohort delivery repositories**, one internal repository (private from the internet) per enterprise program cohort.
 
 <img src="images/divider.png" alt="" width="120">
 
