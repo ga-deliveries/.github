@@ -10,13 +10,13 @@ This organization hosts General Assembly's **per-cohort delivery repositories**,
 
 ## Are you a student?
 
-This is where your cohort's materials live, but you won't join this organization. Your instructor adds you as an **outside collaborator** on your own cohort's repository. Make sure your personal GitHub account has 2FA enabled so you can accept the GitHub email invitation, and feel free to **fork** the repository to keep your work after the cohort ends.
+This is where your cohort's materials live, but you won't join this organization. Your instructor adds you as an **outside collaborator** on your own cohort's repository. Watch for a GitHub email invitation to accept, turn on two-factor authentication (2FA) on your personal account, and feel free to **fork** the repository to keep your work after the cohort ends.
 
 <img src="images/divider.png" alt="" width="120">
 
 ## GA team members
 
-Need access? Make sure you have a personal GitHub account with two-factor authentication (2FA) enabled, then submit the request form with your role and the team or program you're joining. Access is granted to the whole organization, not repository by repository.
+Need access? Use a personal GitHub account and turn on two-factor authentication (2FA), then submit the request form with your role and the team or program you're joining. Access is granted to the whole organization, not repository by repository.
 
 <a href="https://form.asana.com/?k=1z-DuLtzVzJRM5wp7UA8JQ&amp;d=2099496100560"><img src="images/button-request-access.png" alt="Request GitHub org access" width="320"></a>
 
