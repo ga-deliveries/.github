@@ -20,7 +20,7 @@ Need access? Use a personal GitHub account and turn on two-factor authentication
 
 <a href="https://form.asana.com/?k=1z-DuLtzVzJRM5wp7UA8JQ&amp;d=2099496100560"><img src="images/button-request-access.png" alt="Request GitHub org access" width="320"></a>
 
-Not a GA student or team member? Head to [generalassemb.ly](https://generalassemb.ly) to explore our courses and get in touch.
+Not a GA student or team member? Head to [helloga.com](https://helloga.com) to explore our courses and get in touch.
 
 <br>
 
